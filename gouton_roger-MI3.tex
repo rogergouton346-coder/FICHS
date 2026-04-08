@@ -1,0 +1,96 @@
+\documentclass[8pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{array}
+\usepackage{tcolorbox}
+
+\usepackage[width=1.00cm, height=0.00cm, left=0.00cm, right=0.00cm, top=0.00cm, bottom=0.00cm]{geometry}
+%---------------- COULEURS ----------------
+\definecolor{vert}{RGB}{0,150,57}
+\definecolor{jaune}{RGB}{252,209,22}
+\definecolor{rouge}{RGB}{239,51,64}
+\definecolor{bleuENS}{RGB}{20,60,120}
+\definecolor{grisclair}{RGB}{235,235,235}
+
+\begin{document}
+	\thispagestyle{empty}
+		
+				\vspace{0.5cm}
+				
+				%================ LOGOS ==================
+					\begin{center}
+				\begin{tabular}{m{3cm} m{9cm} m{3cm}}
+					\centering\includegraphics[width=2.8cm]{unstim.jpg} &
+					\centering
+					\begin{tikzpicture}
+					\fill[vert] (0,0) rectangle (3,0.4);
+					\fill[jaune] (3,0) rectangle (6,0.4);
+					\fill[rouge] (6,0) rectangle (9,0.4);
+					\end{tikzpicture}
+					&
+					\centering\includegraphics[width=2.8cm]{ENS.jpg}
+				\end{tabular}
+					\end{center}
+				%================ INSTITUTION ==================
+				\begin{center}
+					\textbf{RÉPUBLIQUE DU BÉNIN}\\
+					\textbf{MINISTÈRE DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE SCIENTIFIQUE}\\
+					\textbf{UNIVERSITÉ NATIONALE DES SCIENCES, TECHNOLOGIES, INGÉNIERIE ET MATHÉMATIQUES (UNSTIM)}\\
+					\textbf{\large ÉCOLE NORMALE SUPÉRIEURE DE NATITINGOU}
+				\end{center}
+			
+				\textcolor{bleu}{\rule{\textwidth}{2pt}}
+				
+				
+				\renewcommand{\thesection}{\Roman{section}}
+				
+				\begin{document}
+					
+					\section{MATHEMATIQUES}
+					\textcolor{bleu}{\rule{\textwidth}{2pt}}
+				Soit $f$ une fonction continue périodique. On considère ses coefficients :
+				\[
+				c_n(f) = \frac{1}{2\pi} \int_{0}^{2\pi} f(t)e^{-int}\,dt
+				\]
+				
+				\begin{enumerate}
+					\item Prouver que
+					\[
+					\sum_{n=-\infty}^{+\infty} |c_n(f)|^2 = \frac{1}{2\pi} \int_{0}^{2\pi} |f(t)|^2 dt.
+					\]
+				\end{enumerate}
+					
+				
+				\section*{II. Physique }
+				\textcolor{bleu}{\rule{\textwidth}{2pt}}
+				
+				Démontrer l’invariant de la pseudo-norme du quadrivecteur impulsion :
+				\[
+				\left(\frac{E}{c}\right)^2 - \vec{p}\,^2 = m^2 c^2
+				\]
+				
+				\section*{III. Chimie }
+					\textcolor{bleu}{\rule{\textwidth}{2pt}}s
+				
+				Calculer l’enthalpie libre de réaction $\Delta_r G$ en fonction du quotient de réaction $Q$ :
+				\[
+				\Delta_r G = \Delta_r G^\circ + RT \ln(Q)
+				\]
+					
+					\begin{tcolorbox}[colback=yellow!40, colframe=yellow!40, boxrule=0pt]	
+				En Afrique subsaharienne, la transformation digitale en santé se déploie dans un contexte singulier. Les systèmes de santé y sont caractérisés par une insuffisance chronique de ressources financières, humaines et matérielles (Nabayonga-Orem \& Tashobya, 2016). Les infrastructures numériques, bien que croissantes avec l’essor de la téléphonie mobile et d’Internet, restent inégales et parfois précaires. 
+			\end{tcolorbox}
+	
+	
+	
+	
+\newpage
+
+\end{document}
